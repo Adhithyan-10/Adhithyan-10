@@ -1,18 +1,17 @@
-👋 Hey, I'm Adhithyan Sivaraman T
+<div align="center">🚀 ADHITHYAN SIVARAMAN T
 
-☁️ AWS Certified Cloud Professional | Cloud Engineer | DevOps Enthusiast
+AWS CERTIFIED CLOUD PROFESSIONAL
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Designing+Scalable+Cloud+Architectures;Building+Secure+AWS+Solutions;Exploring+DevOps+%26+Automation;Turning+Cloud+Ideas+Into+Reality" />
-</p><p align="center">
-  <img src="https://img.shields.io/badge/AWS-Certified-orange?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloud-Engineer-blue?style=for-the-badge&logo=icloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/DevOps-Enthusiast-purple?style=for-the-badge&logo=devops&logoColor=white" />
-</p>---
+CLOUD ENGINEER | AWS | DEVOPS
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Designing+Scalable+Cloud+Architectures;Building+Secure+AWS+Solutions;Exploring+DevOps+%26+Automation;Turning+Cloud+Ideas+Into+Reality" /><img src="https://img.shields.io/badge/AWS-Certified-orange?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/CLOUD-ENGINEER-blue?style=for-the-badge&logo=icloud&logoColor=white" />
+<img src="https://img.shields.io/badge/DEVOPS-ENTHUSIAST-purple?style=for-the-badge&logo=devops&logoColor=white" />🎓 Final-Year Computer Science Engineering Student
+☁️ Building Scalable | Secure | Highly Available Cloud Solutions
+
+</div>---
 
 🚀 About Me
-
-🎓 Final-Year B.Tech Computer Science Engineering Student at FISAT, Angamaly.
 
 I'm a Cloud Engineer passionate about designing and deploying scalable, secure, and highly available cloud architectures.
 
@@ -180,18 +179,16 @@ Long-Term Goal: Becoming a skilled Cloud & DevOps Engineer capable of designing,
 
 🤝 Let's Connect!
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/adhithyan-sivaraman-t-399b5b362/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/Adhithyan-10">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:adhithyansivaraman@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p><p align="center">
-  ### ☁️ Build. Automate. Secure. Scale. 🚀
-  <br/>
-  *Turning cloud possibilities into practical solutions.*
-</p>
+<div align="center"><a href="https://www.linkedin.com/in/adhithyan-sivaraman-t-399b5b362/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a><a href="https://github.com/Adhithyan-10">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a><a href="mailto:adhithyansivaraman@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a><br/><br/>
+
+☁️ BUILD. AUTOMATE. SECURE. SCALE. 🚀
+
+Turning cloud possibilities into practical solutions.
+
+</div>
